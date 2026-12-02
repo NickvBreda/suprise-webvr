@@ -7,6 +7,9 @@
 // De positie van het onderdeel in het bestand is de juiste plek in het object.
 
 export const puzzles = [
+  // Schoolgebouw Avans Tilburg: ruimtelijk in 6 stukken gesneden
+  { name: 'Avans Tilburg (school) – 6 stukken', file: './models/avans-tilburg-6.glb' },
+
   // Kerken: ruimtelijk in 4, 6 of 8 stukken gesneden
   { name: 'Sint Petruskerk Uden – 4 stukken',   file: './models/sint-petrus-4.glb' },
   { name: 'Sint Petruskerk Uden – 6 stukken',   file: './models/sint-petrus-6.glb' },
